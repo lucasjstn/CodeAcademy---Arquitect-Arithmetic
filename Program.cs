@@ -6,9 +6,18 @@ namespace ArchitectArithmetic
     {
         public static void Main(string[] args)
         {
-            Console.WriteLine(Rectangle(width: 5, length: 4));
-            Console.WriteLine(Triangle(height: 9, bottom: 10));
-            Console.WriteLine(Circle(radius: 4));
+            double area1 = Triangle(bottom: 750, height: 500);
+            double area2 = Rectangle(width: 1500, length: 2500);
+            double area3 = Circle(375) / 2;
+
+            double result = area1 + area2 + area3;
+
+            double flooringMaterialPrice = 180;
+
+            double finalPrice = flooringMaterialPrice * result;
+
+            Console.WriteLine($"the price the flooring material is: {finalPrice}");
+
         }
 
         static double Rectangle(double width, double length)
