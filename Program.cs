@@ -14,7 +14,7 @@ namespace ArchitectArithmetic
 
             double flooringMaterialPrice = 180;
 
-            double finalPrice = flooringMaterialPrice * result;
+            double finalPrice = Math.Round(flooringMaterialPrice * result, 2);
 
             Console.WriteLine($"the price the flooring material is: {finalPrice}");
 
